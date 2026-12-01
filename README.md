@@ -27,4 +27,6 @@ Bring Your Own Infrastructure:
 
 ## Licensing
 
-MIT License
+MIT License""
+
+Just for the CI Administrator certification
